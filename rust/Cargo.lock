@@ -2192,9 +2192,9 @@ dependencies = [
 
 [[package]]
 name = "xara"
-version = "0.4.2"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fbbf83fd271e6aa9f3b06c4fb2ebaedbb717a87c0f158eff7b74e4a448552eaf"
+checksum = "1044e49c37f13414155940227814d162f1eaa066c631ef53e8fc0474db99a954"
 dependencies = [
  "base64",
  "byteorder",
