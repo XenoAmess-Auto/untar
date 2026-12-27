@@ -37,7 +37,7 @@ cab = "0.6"
 # Unix archive (.ar) support
 ar = "0.9"
 # cpio archive support
-cpio = "0.4"
+cpio = "0.5"
 # ISO 9660 image support
 iso9660-rs = "1.0"
 # Block I/O trait used by iso9660-rs
